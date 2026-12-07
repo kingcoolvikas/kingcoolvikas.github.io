@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vikas Anand | Security Analyst &amp; AppSec Specialist</title>
+<title>Vikas Anand | Security Analyst &amp; Penetration Tester</title>
 
-<meta name="description" content="Vikas Anand — Security Analyst and AppSec Specialist based in Patna, India. Web, API, Android and network VAPT: 100+ engagements, 200+ validated vulnerabilities found.">
+<meta name="description" content="Vikas Anand — security analyst and penetration tester in New Delhi. Web, API, Android and network VAPT: 120+ engagements, 250+ validated vulnerabilities, 100+ of them high or critical.">
 <meta name="author" content="Vikas Anand">
 <meta name="theme-color" content="#07080f">
 <link rel="canonical" href="https://kingcoolvikas.github.io/">
 
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Vikas Anand | Security Analyst &amp; AppSec Specialist">
-<meta property="og:description" content="Web, API, Android and network VAPT. 100+ engagements, 200+ validated findings, 100+ companies via bug bounty.">
+<meta property="og:title" content="Vikas Anand | Security Analyst &amp; Penetration Tester">
+<meta property="og:description" content="Penetration tester with 1.7 years across web, API, Android and network security. 120+ VAPT engagements, 250+ validated findings, 100+ high or critical.">
 <meta property="og:url" content="https://kingcoolvikas.github.io/">
 <meta property="og:image" content="https://kingcoolvikas.github.io/og-image.png">
-<meta property="og:image:alt" content="Vikas Anand — Security Analyst and AppSec Specialist">
+<meta property="og:image:alt" content="Vikas Anand — Security Analyst and Penetration Tester">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Vikas Anand | Security Analyst &amp; AppSec Specialist">
-<meta name="twitter:description" content="Web, API, Android and network VAPT. 100+ engagements, 200+ validated findings.">
+<meta name="twitter:title" content="Vikas Anand | Security Analyst &amp; Penetration Tester">
+<meta name="twitter:description" content="Web, API, Android and network VAPT. 120+ engagements, 250+ validated findings.">
 <meta name="twitter:image" content="https://kingcoolvikas.github.io/og-image.png">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -31,10 +31,10 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Vikas Anand",
-  "jobTitle": "Security Analyst",
+  "jobTitle": "Security Analyst & Penetration Tester",
   "url": "https://kingcoolvikas.github.io/",
   "email": "mailto:kingcoolvikas@gmail.com",
-  "address": { "@type": "PostalAddress", "addressLocality": "Patna", "addressRegion": "Bihar", "addressCountry": "IN" },
+  "address": { "@type": "PostalAddress", "addressLocality": "New Delhi", "addressRegion": "Delhi", "addressCountry": "IN" },
   "knowsAbout": ["Penetration Testing", "Web Application Security", "API Security", "Android Security", "Network Security", "Bug Bounty"],
   "sameAs": [
     "https://github.com/kingcoolvikas",
@@ -187,6 +187,8 @@ h2 span{background:linear-gradient(135deg,#a855f7,#06b6d4);-webkit-background-cl
 .svc-icon.api{color:#06b6d4}
 .svc-icon.mob{color:#f43f5e}
 .svc-icon.net{color:#f59e0b}
+.svc-icon.audit{color:#10b981}
+.svc-icon.ai{color:#818cf8}
 .svc h3{font-size:13px;font-weight:600;color:#fff;margin-bottom:6px}
 .svc p{font-size:12.5px;color:var(--dim);line-height:1.6}
 
@@ -254,7 +256,7 @@ a.cert-card:hover .cert-link{color:var(--accent2)}
 a.cert-card:hover{border-color:rgba(168,85,247,.5)}
 
 /* RECOGNITION */
-.recog{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.recog{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px}
 .recog-item{padding:18px 20px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.02);display:flex;flex-direction:column}
 .recog-k{display:block;font-family:var(--mono);font-size:10.5px;color:var(--accent);letter-spacing:1.5px;margin-bottom:6px}
 .recog-item p{font-size:12.5px;color:var(--dim);line-height:1.6}
@@ -277,6 +279,11 @@ a.cert-card:hover{border-color:rgba(168,85,247,.5)}
 .bounty-note{color:var(--dim);font-size:14px;max-width:420px;line-height:1.7}
 .bounty-note a{color:var(--accent2);text-decoration:none;border-bottom:1px solid rgba(6,182,212,.35)}
 .bounty-note a:hover{color:var(--accent)}
+.bounty-notable{padding:18px 20px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.02);max-width:780px;margin-bottom:32px}
+.bn-k{font-family:var(--mono);font-size:10.5px;color:var(--accent);letter-spacing:1.5px}
+.bounty-notable ul{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.bounty-notable li{font-size:13px;color:var(--dim);padding-left:15px;position:relative;line-height:1.6}
+.bounty-notable li::before{content:'→';position:absolute;left:0;color:var(--accent);font-size:11px}
 
 /* HALL OF FAME LOGOS */
 .hall-logo-grid{
@@ -352,6 +359,15 @@ a.cert-card:hover{border-color:rgba(168,85,247,.5)}
 }
 .finding-link:hover{color:var(--accent2)}
 .findings-cta{margin-top:32px;text-align:center}
+
+/* ADVISORIES */
+.advisories{margin-top:48px}
+.adv-intro{color:var(--dim);font-size:13.5px;line-height:1.7;margin:8px 0 18px;max-width:620px}
+.adv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.adv{display:flex;flex-direction:column;gap:5px;padding:14px 16px;border:1px solid var(--border);border-radius:10px;background:rgba(255,255,255,.02);text-decoration:none;transition:all .2s}
+.adv:hover{border-color:rgba(168,85,247,.45);background:rgba(168,85,247,.06);transform:translateY(-2px)}
+.adv-repo{font-family:var(--mono);font-size:11px;color:var(--accent2);letter-spacing:.5px}
+.adv-id{font-family:var(--mono);font-size:10.5px;color:var(--dim);letter-spacing:.5px}
 
 /* CONTACT */
 .contact-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px}
@@ -503,23 +519,23 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
 <!-- HERO -->
 <section id="home" aria-labelledby="hero-title">
   <div class="hero-badge"><span class="dot" aria-hidden="true"></span> Available for security engagements</div>
-  <h1 class="hero-h1" id="hero-title">Security<br><span class="grad">Analyst &amp;</span><br>AppSec Specialist</h1>
-  <p class="hero-sub">I find the bugs that break real products — auth bypass, IDOR, injection, business-logic flaws — across <strong>web, API, Android and network</strong> scope. 100+ VAPT engagements, 200+ validated findings, and a bug-bounty record with 100+ companies.</p>
+  <h1 class="hero-h1" id="hero-title">Security<br><span class="grad">Analyst &amp;</span><br>Penetration Tester</h1>
+  <p class="hero-sub">Penetration tester with <strong>1.7 years</strong> across web, API, Android and network security — currently on assignment at <strong>NIC Headquarters, New Delhi</strong>. 120+ VAPT engagements, 250+ validated vulnerabilities, 100+ of them high or critical.</p>
 
   <div class="stat-block">
     <div class="stat-row">
-      <div class="stat-box"><div class="stat-n" data-target="100" data-suffix="+">100+</div><div class="stat-l">VAPT Engagements</div></div>
-      <div class="stat-box"><div class="stat-n" data-target="200" data-suffix="+">200+</div><div class="stat-l">Vulns Found</div></div>
+      <div class="stat-box"><div class="stat-n" data-target="120" data-suffix="+">120+</div><div class="stat-l">VAPT Engagements</div></div>
+      <div class="stat-box"><div class="stat-n" data-target="250" data-suffix="+">250+</div><div class="stat-l">Vulns Found</div></div>
       <div class="stat-box"><div class="stat-n" data-target="100" data-suffix="+">100+</div><div class="stat-l">Companies Secured</div></div>
-      <div class="stat-box"><div class="stat-n" data-target="80" data-suffix="+">80+</div><div class="stat-l">Govt. Orgs.</div></div>
+      <div class="stat-box"><div class="stat-n" data-target="100" data-suffix="+">100+</div><div class="stat-l">Govt. Clients</div></div>
     </div>
-    <p class="stat-source">Client work above · bug-bounty record public on <a href="https://hackerone.com/kingcoolvikas" target="_blank" rel="noopener noreferrer me">HackerOne</a></p>
+    <p class="stat-source">Client work above · HackerOne reputation 670 · impact 14.33 · <a href="https://hackerone.com/kingcoolvikas" target="_blank" rel="noopener noreferrer me">public profile</a></p>
   </div>
 
   <div class="btns">
     <a href="#contact" class="btn btn-p"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Let's Work Together</a>
     <a href="https://hackerone.com/kingcoolvikas" target="_blank" rel="noopener noreferrer me" class="btn btn-o"><svg class="icon" aria-hidden="true"><use href="#i-bug"></use></svg> HackerOne Profile</a>
-    <a href="assets/Vikas_Anand_Resume_17_Aug_2026.pdf" class="btn btn-dl" target="_blank" rel="noopener noreferrer">
+    <a href="assets/Vikas_Anand_Resume_25_Nov.pdf" class="btn btn-dl" target="_blank" rel="noopener noreferrer">
       <svg class="icon" aria-hidden="true"><use href="#i-file-text"></use></svg> View Resume
     </a>
   </div>
@@ -531,15 +547,17 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
   <h2 class="s-title" id="about-title">Who I <span>Am</span></h2>
   <div class="about-layout">
     <div class="glass about-card">
-      <p>I'm a <strong>Security Analyst</strong> with <strong>1+ year</strong> across web application, API, Android and network penetration testing. Over <strong>100+ VAPT engagements</strong> for government and private-sector clients I've reported <strong>200+ validated vulnerabilities</strong> — broken object-level authorisation and IDOR, SQL injection, XSS, auth flaws and business-logic weaknesses — and worked with the teams that fixed them.</p>
-      <p>Outside client work I hunt on <strong>HackerOne</strong> — reputation <strong>630</strong>, impact <strong>16.25</strong> — with valid reports accepted by <strong>100+ organisations</strong> including Google, NASA, IBM, BBC, the U.S. Department of Defense and the United Nations. I publish the techniques behind the interesting ones so other hunters can reproduce them.</p>
-      <p>Every finding is validated against <strong>CVSS v3.1</strong> and reproduced with a proof of concept before it goes in the report — no scanner noise, no unverified criticals.</p>
+      <p>I'm a security analyst and penetration tester with <strong>1.7 years</strong> across web application, API, Android and network security, red teaming and bug bounty. Across <strong>120+ VAPT engagements</strong> for 100 government and 20 private-sector clients I've identified and validated <strong>250+ vulnerabilities</strong> — 100+ of them high or critical (CVSS 7.0+) — and worked with the teams that fixed them.</p>
+      <p>I'm currently on assignment at <strong>NIC Headquarters, New Delhi</strong>, running network VAPT and configuration audits of video-conferencing codecs and network infrastructure, and building an <strong>offline LLM assistant</strong> that automates routine ICT audit tasks without sending data off-site.</p>
+      <p>Outside client work I hunt on <strong>HackerOne</strong> — reputation <strong>670</strong>, impact <strong>14.33</strong> — with valid reports accepted by <strong>100+ organisations</strong> including Google, NASA, IBM, the BBC and the U.S. Department of Defense. I'm credited as a reporter in five GitHub security advisories, and every finding I ship is validated against CVSS v3.1 and reproduced with a proof of concept.</p>
     </div>
     <div class="services">
       <div class="svc"><div class="svc-icon web"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></div><h3>Web App Testing</h3><p>OWASP Top 10, auth flaws, IDOR, injection, business-logic abuse.</p></div>
       <div class="svc"><div class="svc-icon api"><svg class="icon" aria-hidden="true"><use href="#i-plug"></use></svg></div><h3>API Security</h3><p>REST &amp; GraphQL, broken object-level auth, fuzzing, rate limiting.</p></div>
       <div class="svc"><div class="svc-icon mob"><svg class="icon" aria-hidden="true"><use href="#i-smartphone"></use></svg></div><h3>Android DAST/SAST</h3><p>Frida, Objection, JADX, MobSF and ADB against real devices.</p></div>
-      <div class="svc"><div class="svc-icon net"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></div><h3>Network VAPT</h3><p>Scanning, exploitation and assessment with Nessus and Nmap.</p></div>
+      <div class="svc"><div class="svc-icon net"><svg class="icon" aria-hidden="true"><use href="#i-network"></use></svg></div><h3>Network VAPT</h3><p>Scanning, exploitation and assessment with Nessus, Nmap and OpenVAS.</p></div>
+      <div class="svc"><div class="svc-icon audit"><svg class="icon" aria-hidden="true"><use href="#i-file-text"></use></svg></div><h3>Security Auditing</h3><p>IS audits, Aadhaar AUA/KUA compliance, CIS Benchmarks and configuration reviews.</p></div>
+      <div class="svc"><div class="svc-icon ai"><svg class="icon" aria-hidden="true"><use href="#i-cloud"></use></svg></div><h3>Automation &amp; AI</h3><p>Python, Bash and PowerShell tooling, including offline LLMs for audit automation.</p></div>
     </div>
   </div>
 
@@ -571,7 +589,7 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
       <div class="skill-item"><div class="skill-top"><span class="n">Python / Bash</span><span class="p">78%</span></div><div class="track" role="img" aria-label="Python and Bash: 78 percent"><div class="fill" data-w="78" style="--w:78%"></div></div></div>
       <div class="skill-item"><div class="skill-top"><span class="n">Frida / JADX / MobSF</span><span class="p">76%</span></div><div class="track" role="img" aria-label="Frida, JADX and MobSF: 76 percent"><div class="fill" data-w="76" style="--w:76%"></div></div></div>
       <div class="chip-wrap mt-20">
-        <span class="chip">Kali Linux</span><span class="chip">OWASP Top 10</span><span class="chip">Shodan</span><span class="chip">Censys</span><span class="chip">Amass</span><span class="chip">Subfinder</span><span class="chip">FFUF</span><span class="chip">httpx</span><span class="chip">Naabu</span><span class="chip">Wireshark</span><span class="chip">ADB</span><span class="chip">Objection</span><span class="chip">CVSS v3.1</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">OWASP API Top 10</span>
+        <span class="chip">Kali Linux</span><span class="chip">OWASP Top 10</span><span class="chip">Shodan</span><span class="chip">Censys</span><span class="chip">Amass</span><span class="chip">Subfinder</span><span class="chip">FFUF</span><span class="chip">httpx</span><span class="chip">Naabu</span><span class="chip">Wireshark</span><span class="chip">ADB</span><span class="chip">Objection</span><span class="chip">CVSS v3.1</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">OWASP API Top 10</span><span class="chip">OWASP MASVS</span><span class="chip">CIS Benchmarks</span><span class="chip">OWASP ZAP</span><span class="chip">Postman</span><span class="chip">OpenVAS</span><span class="chip">Masscan</span><span class="chip">Impacket</span><span class="chip">Hashcat</span><span class="chip">PowerShell</span><span class="chip">Aadhaar AUA/KUA</span>
       </div>
     </div>
   </div>
@@ -640,24 +658,32 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
   <h2 class="s-title" id="exp-title">My <span>Journey</span></h2>
   <div class="exp-grid">
     <div class="glass exp-card">
-      <div class="exp-date">JULY 2025 – PRESENT</div>
-      <div class="exp-title">Security Analyst</div>
-      <div class="exp-org">Innovador Infotech Pvt. Ltd.</div>
+      <div class="exp-date">OCT 2026 – PRESENT</div>
+      <div class="exp-title">Security Administrator</div>
+      <div class="exp-org">NIC Headquarters, New Delhi · via Innovador</div>
       <ul class="exp-list">
-        <li>Conducted 100+ VAPT engagements for government and private-sector clients across web, API, network and Android applications.</li>
-        <li>Identified, validated and reported 35+ Critical/High severity issues (CVSS 7.0+) — authentication flaws, SQL injection, XSS, IDOR, injection and business-logic weaknesses.</li>
-        <li>Performed on-site assessments at State Government departments and Central Government organisations, including the National Investigation Agency (NIA), Raipur.</li>
-        <li>Worked directly with development teams on remediation, then retested to confirm closure.</li>
+        <li>Run network VAPT, configuration audits and security hardening of video-conferencing codecs and network infrastructure.</li>
+        <li>Identify misconfigurations, assess risk and deliver remediation guidance to strengthen network security.</li>
+        <li>Built an offline LLM assistant that automates routine network ICT audit tasks, with no data leaving the environment.</li>
       </ul>
     </div>
     <div class="glass exp-card">
-      <div class="exp-date">APRIL 2025 – JUNE 2025</div>
-      <div class="exp-title">Red Team Consultant</div>
-      <div class="exp-org">CyberNeonGen</div>
+      <div class="exp-date">JUL 2025 – SEP 2026</div>
+      <div class="exp-title">Security Analyst</div>
+      <div class="exp-org">Innovador Infotech Pvt. Ltd. · Patna, Bihar</div>
       <ul class="exp-list">
-        <li>Executed web application exploitation and attack-simulation exercises for enterprise clients.</li>
-        <li>Turned isolated issues into realistic attack paths and threat narratives.</li>
-        <li>Delivered prioritised hardening recommendations to strengthen client security posture.</li>
+        <li>Completed 120+ VAPT engagements for 100 government and 20 private-sector clients across web, API, network and Android.</li>
+        <li>Identified, validated and reported 250+ vulnerabilities, including 100+ high and critical (CVSS 7.0+): auth flaws, SQL injection, XSS, IDOR and business-logic weaknesses.</li>
+        <li>Conducted on-site assessments at state and central government organisations, including the National Investigation Agency (NIA), Raipur.</li>
+      </ul>
+    </div>
+    <div class="glass exp-card">
+      <div class="exp-date">APR 2025 – JUN 2025</div>
+      <div class="exp-title">Red Team Consultant</div>
+      <div class="exp-org">CyberNeonGen · Remote</div>
+      <ul class="exp-list">
+        <li>Conducted red-team assessments for enterprise clients, focused on web application exploitation and attack simulation.</li>
+        <li>Collaborated with security and engineering teams to improve security posture and threat mitigation.</li>
       </ul>
     </div>
     <div class="glass exp-card">
@@ -687,10 +713,10 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
   <div class="mt-48">
     <div class="s-label label-tight">// Certifications</div>
     <div class="cert-row">
-      <a class="glass cert-card" href="https://drive.google.com/file/d/1rfvZaz6KKy0qy6dp5erp6brZXiLBFrgu/view" target="_blank" rel="noopener noreferrer" aria-label="View CAPenX certificate (opens in a new tab)">
+      <a class="glass cert-card" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXdr3l5ZZnXc9rmLJJu1zTOE5FsUiCQPjJ7coklFr8X6xF-cfEFldZex2CvbDDr8ylHcYMc33FV6lAw5g26aDBds" target="_blank" rel="noopener noreferrer" aria-label="View CAPenX certificate (opens in a new tab)">
         <div class="cert-badge x"><svg class="icon" aria-hidden="true"><use href="#i-bug"></use></svg></div>
         <div class="cert-name">Certified AppSec Pentesting eXpert</div>
-        <div class="cert-code">CAPENX</div>
+        <div class="cert-code">CAPENX · THE SECOPS GROUP</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
       <a class="glass cert-card" href="https://drive.google.com/file/d/1xWA2_pQbMMG5V-QkgSU-nDFRbjzzszju/view" target="_blank" rel="noopener noreferrer" aria-label="View CEH V12 Practical certificate (opens in a new tab)">
@@ -699,16 +725,16 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
         <div class="cert-code">CEH V12 PRACTICAL · EC-COUNCIL</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
-      <a class="glass cert-card" href="https://drive.google.com/file/d/1muZOQJmryme3gyAHVhv0Eh7eUOjW0e5p/view" target="_blank" rel="noopener noreferrer" aria-label="View Certified AppSec Practitioner certificate (opens in a new tab)">
+      <a class="glass cert-card" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXW35_e6copFERbRAYJBhC3S3GFdS4gUD4wUDrhfJkHl0ks7fLiKNwRNL4DlTfXxkJ1flinL99Fs0M5AfXaSHUQg" target="_blank" rel="noopener noreferrer" aria-label="View Certified AppSec Practitioner certificate (opens in a new tab)">
         <div class="cert-badge c"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></div>
         <div class="cert-name">Certified AppSec Practitioner</div>
         <div class="cert-code">CAP · THE SECOPS GROUP</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
-      <a class="glass cert-card" href="https://drive.google.com/file/d/1cTqy5MKEkGZpUIvuFPAA9wLF1KRQrfJU/view" target="_blank" rel="noopener noreferrer" aria-label="View CCSP-AWS certificate (opens in a new tab)">
+      <a class="glass cert-card" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXQPZDu_Nm9u1a1gwkErOme8E_Diy74Wg6htyOFhztqmfKxdi6626K3kgwNGOTTqtsDovAo0ezGvMOLFNSEzbaJg" target="_blank" rel="noopener noreferrer" aria-label="View CCSP-AWS certificate (opens in a new tab)">
         <div class="cert-badge a"><svg class="icon" aria-hidden="true"><use href="#i-cloud"></use></svg></div>
         <div class="cert-name">Certified Cloud Security Practitioner</div>
-        <div class="cert-code">CCSP-AWS</div>
+        <div class="cert-code">CCSP-AWS · THE SECOPS GROUP</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
     </div>
@@ -716,6 +742,13 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
     <div class="mt-48">
       <div class="s-label label-tight">// Recognition</div>
       <div class="recog">
+        <div class="recog-item">
+          <span class="recog-k">JUL 2026 · HACKERONE LHE</span>
+          <p>4th place — HackerOne India South Meetup Live Hacking Event</p>
+          <div class="recog-links">
+            <a href="https://leaderboards.hackerone.live/india-south-meetup-july-2026" target="_blank" rel="noopener noreferrer" aria-label="View the HackerOne India South Meetup LHE leaderboard (opens in a new tab)">Leaderboard <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </div>
         <div class="recog-item">
           <span class="recog-k">LETTER OF APPRECIATION</span>
           <p>University of Cambridge &amp; Drexel University</p>
@@ -803,6 +836,18 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
 
   </div>
 
+  <div class="advisories">
+    <div class="s-label">// Open-source advisories</div>
+    <p class="adv-intro">Credited as a reporter in five GitHub security advisories — each one publicly verifiable.</p>
+    <div class="adv-grid">
+      <a class="adv" href="https://github.com/code16/sharp/security/advisories/GHSA-4qrp-9h7g-2ppj" target="_blank" rel="noopener noreferrer"><span class="adv-repo">code16/sharp</span><span class="adv-id">GHSA-4qrp-9h7g-2ppj</span></a>
+      <a class="adv" href="https://github.com/code16/sharp/security/advisories/GHSA-rvwr-v9r9-85m5" target="_blank" rel="noopener noreferrer"><span class="adv-repo">code16/sharp</span><span class="adv-id">GHSA-rvwr-v9r9-85m5</span></a>
+      <a class="adv" href="https://github.com/code16/sharp/security/advisories/GHSA-3hg9-hhvr-c4pf" target="_blank" rel="noopener noreferrer"><span class="adv-repo">code16/sharp</span><span class="adv-id">GHSA-3hg9-hhvr-c4pf</span></a>
+      <a class="adv" href="https://github.com/code16/sharp/security/advisories/GHSA-q59m-h439-74rj" target="_blank" rel="noopener noreferrer"><span class="adv-repo">code16/sharp</span><span class="adv-id">GHSA-q59m-h439-74rj</span></a>
+      <a class="adv" href="https://github.com/novuhq/novu/security/advisories/GHSA-8r9x-mc5v-3g34" target="_blank" rel="noopener noreferrer"><span class="adv-repo">novuhq/novu</span><span class="adv-id">GHSA-8r9x-mc5v-3g34</span></a>
+    </div>
+  </div>
+
   <div class="findings-cta">
     <a href="https://kingcoolvikas.medium.com" target="_blank" rel="noopener noreferrer" class="btn btn-o"><svg class="icon icon--brand" aria-hidden="true"><use href="#i-medium"></use></svg> All writeups on Medium</a>
   </div>
@@ -816,9 +861,17 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
     <div>
       <div class="bounty-count" data-target="100" data-suffix="+">100+</div>
       <div class="bounty-count-label">COMPANIES WITH VALID REPORTS</div>
-      <div class="bounty-meta">HackerOne reputation 630 · impact 16.25</div>
+      <div class="bounty-meta">HackerOne reputation 670 · impact 14.33</div>
     </div>
     <p class="bounty-note">Valid vulnerabilities submitted through HackerOne and direct programs. The full, timestamped record lives on my <a href="https://hackerone.com/kingcoolvikas" target="_blank" rel="noopener noreferrer me">HackerOne profile</a> — a selection of the programs is below.</p>
+  </div>
+  <div class="bounty-notable">
+    <span class="bn-k">NOTABLE DISCLOSURES</span>
+    <ul>
+      <li>SQL injection affecting John Deere.</li>
+      <li>HTTP Basic Authentication credentials exposed in an AT&amp;T JavaScript file.</li>
+      <li>AWS S3 production-bucket misconfiguration permitting unauthorised write access.</li>
+    </ul>
   </div>
   <div class="hall-logo-grid">
 
@@ -952,8 +1005,8 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
   <div class="contact-layout">
     <div class="c-cards">
       <div class="glass c-card"><div class="c-icon m"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></div><div><div class="c-label">Email</div><div class="c-val"><a href="mailto:kingcoolvikas@gmail.com">kingcoolvikas@gmail.com</a></div></div></div>
-      <div class="glass c-card"><div class="c-icon p"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></div><div><div class="c-label">Phone</div><div class="c-val"><a href="tel:+917979948925">+91&nbsp;7979948925</a></div></div></div>
-      <div class="glass c-card"><div class="c-icon loc"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg></div><div><div class="c-label">Location</div><div class="c-val">Patna, Bihar, India</div></div></div>
+      <div class="glass c-card"><div class="c-icon p"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></div><div><div class="c-label">Phone</div><div class="c-val"><a href="tel:+917979948925">+91&nbsp;79799&nbsp;48925</a></div></div></div>
+      <div class="glass c-card"><div class="c-icon loc"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"></use></svg></div><div><div class="c-label">Location</div><div class="c-val">New Delhi, India</div></div></div>
       <div class="glass c-card"><div class="c-icon l"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></div><div><div class="c-label">LinkedIn</div><div class="c-val"><a href="https://linkedin.com/in/kingcoolvikas" target="_blank" rel="noopener noreferrer me">kingcoolvikas</a></div></div></div>
       <div class="glass c-card"><div class="c-icon h"><svg class="icon" aria-hidden="true"><use href="#i-bug"></use></svg></div><div><div class="c-label">HackerOne</div><div class="c-val"><a href="https://hackerone.com/kingcoolvikas" target="_blank" rel="noopener noreferrer me">kingcoolvikas</a></div></div></div>
     </div>
