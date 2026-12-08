@@ -243,12 +243,8 @@ h2 span{background:linear-gradient(135deg,#a855f7,#06b6d4);-webkit-background-cl
 /* CERTS */
 .cert-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
 .cert-card{padding:28px;display:flex;flex-direction:column;gap:12px;align-items:flex-start;text-decoration:none}
-.cert-badge{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center}
-.cert-badge .icon{width:20px;height:20px}
-.cert-badge.p{background:rgba(168,85,247,.15);color:#a855f7}
-.cert-badge.c{background:rgba(6,182,212,.15);color:#06b6d4}
-.cert-badge.a{background:rgba(245,158,11,.15);color:#f59e0b}
-.cert-badge.x{background:rgba(16,185,129,.15);color:#10b981}
+.cert-badge{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#eef2f7;padding:6px;flex-shrink:0}
+.cert-badge img{width:100%;height:100%;object-fit:contain;display:block}
 .cert-name{font-size:14px;font-weight:600;color:#fff;line-height:1.4}
 .cert-code{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:1.5px}
 .cert-link{margin-top:auto;padding-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:1.5px;color:var(--accent);display:inline-flex;align-items:center;gap:6px}
@@ -589,7 +585,7 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
       <div class="skill-item"><div class="skill-top"><span class="n">Python / Bash</span><span class="p">78%</span></div><div class="track" role="img" aria-label="Python and Bash: 78 percent"><div class="fill" data-w="78" style="--w:78%"></div></div></div>
       <div class="skill-item"><div class="skill-top"><span class="n">Frida / JADX / MobSF</span><span class="p">76%</span></div><div class="track" role="img" aria-label="Frida, JADX and MobSF: 76 percent"><div class="fill" data-w="76" style="--w:76%"></div></div></div>
       <div class="chip-wrap mt-20">
-        <span class="chip">Kali Linux</span><span class="chip">OWASP Top 10</span><span class="chip">Shodan</span><span class="chip">Censys</span><span class="chip">Amass</span><span class="chip">Subfinder</span><span class="chip">FFUF</span><span class="chip">httpx</span><span class="chip">Naabu</span><span class="chip">Wireshark</span><span class="chip">ADB</span><span class="chip">Objection</span><span class="chip">CVSS v3.1</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">OWASP API Top 10</span><span class="chip">OWASP MASVS</span><span class="chip">CIS Benchmarks</span><span class="chip">OWASP ZAP</span><span class="chip">Postman</span><span class="chip">OpenVAS</span><span class="chip">Masscan</span><span class="chip">Impacket</span><span class="chip">Hashcat</span><span class="chip">PowerShell</span><span class="chip">Aadhaar AUA/KUA</span>
+        <span class="chip">Kali Linux</span><span class="chip">OWASP Top 10</span><span class="chip">Shodan</span><span class="chip">Censys</span><span class="chip">Amass</span><span class="chip">Subfinder</span><span class="chip">FFUF</span><span class="chip">httpx</span><span class="chip">Naabu</span><span class="chip">Wireshark</span><span class="chip">ADB</span><span class="chip">Objection</span><span class="chip">CVSS v3.1</span><span class="chip">MITRE ATT&amp;CK</span><span class="chip">OWASP API Top 10</span><span class="chip">OWASP MASVS</span><span class="chip">CIS Benchmarks</span><span class="chip">OWASP ZAP</span><span class="chip">Postman</span><span class="chip">OpenVAS</span><span class="chip">Masscan</span><span class="chip">Impacket</span><span class="chip">Hashcat</span><span class="chip">PowerShell</span><span class="chip">Aadhaar AUA/KUA</span><span class="chip">sqlmap</span><span class="chip">Metasploit</span><span class="chip">Hydra</span><span class="chip">SearchSploit</span><span class="chip">John the Ripper</span><span class="chip">Netcat</span><span class="chip">Nipper</span><span class="chip">tcpdump</span><span class="chip">Apktool</span><span class="chip">JADX</span><span class="chip">Nmap</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">Android Studio</span>
       </div>
     </div>
   </div>
@@ -648,6 +644,52 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
         <div class="tool-name">Frida</div>
         <div class="tool-desc">Dynamic analysis</div>
       </div>
+
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/postman.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Postman</div>
+        <div class="tool-desc">API testing</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/zap.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">OWASP ZAP</div>
+        <div class="tool-desc">Web scanner</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/wireshark.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Wireshark</div>
+        <div class="tool-desc">Packet analysis</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/metasploit.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Metasploit</div>
+        <div class="tool-desc">Exploitation</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/hashcat.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Hashcat</div>
+        <div class="tool-desc">Password cracking</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/androidstudio.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Android Studio</div>
+        <div class="tool-desc">App analysis</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/android.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">ADB</div>
+        <div class="tool-desc">Device bridge</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/python.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Python</div>
+        <div class="tool-desc">Automation</div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-logo"><img src="assets/logos/bash.svg" alt="" width="86" height="38" loading="lazy" decoding="async"></div>
+        <div class="tool-name">Bash</div>
+        <div class="tool-desc">Scripting</div>
+      </div>
     </div>
   </div>
 </section>
@@ -695,18 +737,6 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
         <li>Focused on cybersecurity, networking and software engineering.</li>
       </ul>
     </div>
-    <div class="glass exp-card exp-card--stack">
-      <div>
-        <div class="exp-date">OPEN SOURCE</div>
-        <div class="exp-title">S1MPL3_R3CON</div>
-        <div class="exp-org">github.com/kingcoolvikas</div>
-        <ul class="exp-list mt-10">
-          <li>Recon automation pipeline covering subdomain discovery, HTTP probing and port scanning.</li>
-          <li>Chains ProjectDiscovery tools into a single workflow instead of a dozen manual commands.</li>
-        </ul>
-      </div>
-      <a href="https://github.com/kingcoolvikas/S1MPL3_R3CON" target="_blank" rel="noopener noreferrer" class="btn btn-o btn-fit"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg> View on GitHub</a>
-    </div>
   </div>
 
   <!-- CERTS -->
@@ -714,25 +744,25 @@ footer{padding:28px 80px;border-top:1px solid var(--border);display:flex;justify
     <div class="s-label label-tight">// Certifications</div>
     <div class="cert-row">
       <a class="glass cert-card" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXdr3l5ZZnXc9rmLJJu1zTOE5FsUiCQPjJ7coklFr8X6xF-cfEFldZex2CvbDDr8ylHcYMc33FV6lAw5g26aDBds" target="_blank" rel="noopener noreferrer" aria-label="View CAPenX certificate (opens in a new tab)">
-        <div class="cert-badge x"><svg class="icon" aria-hidden="true"><use href="#i-bug"></use></svg></div>
+        <div class="cert-badge"><img src="assets/logos/cert-secops.png" alt="" width="32" height="32" loading="lazy"></div>
         <div class="cert-name">Certified AppSec Pentesting eXpert</div>
         <div class="cert-code">CAPENX · THE SECOPS GROUP</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
       <a class="glass cert-card" href="https://drive.google.com/file/d/1xWA2_pQbMMG5V-QkgSU-nDFRbjzzszju/view" target="_blank" rel="noopener noreferrer" aria-label="View CEH V12 Practical certificate (opens in a new tab)">
-        <div class="cert-badge p"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></div>
+        <div class="cert-badge"><img src="assets/logos/cert-eccouncil.png" alt="" width="32" height="32" loading="lazy"></div>
         <div class="cert-name">Certified Ethical Hacker</div>
         <div class="cert-code">CEH V12 PRACTICAL · EC-COUNCIL</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
       <a class="glass cert-card" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXW35_e6copFERbRAYJBhC3S3GFdS4gUD4wUDrhfJkHl0ks7fLiKNwRNL4DlTfXxkJ1flinL99Fs0M5AfXaSHUQg" target="_blank" rel="noopener noreferrer" aria-label="View Certified AppSec Practitioner certificate (opens in a new tab)">
-        <div class="cert-badge c"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></div>
+        <div class="cert-badge"><img src="assets/logos/cert-secops.png" alt="" width="32" height="32" loading="lazy"></div>
         <div class="cert-name">Certified AppSec Practitioner</div>
         <div class="cert-code">CAP · THE SECOPS GROUP</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
       </a>
       <a class="glass cert-card" href="https://candidate.speedexam.net/certificate.aspx?SSTATE=am4131EniU8ntjp4bO5mXQPZDu_Nm9u1a1gwkErOme8E_Diy74Wg6htyOFhztqmfKxdi6626K3kgwNGOTTqtsDovAo0ezGvMOLFNSEzbaJg" target="_blank" rel="noopener noreferrer" aria-label="View CCSP-AWS certificate (opens in a new tab)">
-        <div class="cert-badge a"><svg class="icon" aria-hidden="true"><use href="#i-cloud"></use></svg></div>
+        <div class="cert-badge"><img src="assets/logos/cert-secops.png" alt="" width="32" height="32" loading="lazy"></div>
         <div class="cert-name">Certified Cloud Security Practitioner</div>
         <div class="cert-code">CCSP-AWS · THE SECOPS GROUP</div>
         <span class="cert-link">View certificate <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span>
